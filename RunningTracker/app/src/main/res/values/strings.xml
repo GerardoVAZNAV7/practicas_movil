@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Running Tracker</string>
+    <string name="notif_channel_name">Entrenamiento en curso</string>
+    <string name="notif_title">Running Tracker</string>
+    <string name="notif_text_running">Registrando tu recorrido…</string>
+    <string name="notif_text_paused">Entrenamiento en pausa</string>
+</resources>
