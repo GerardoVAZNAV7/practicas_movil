@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Practica 15 Notificaciones</string>
+    <!-- Debe coincidir con NotificationHelper.CHANNEL_PUSH -->
+    <string name="channel_push_id" translatable="false">canal_push</string>
+</resources>
